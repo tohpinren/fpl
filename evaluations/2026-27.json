@@ -1,13 +1,96 @@
 {
   "season": "2026-27",
   "pending_origins": [
-    9,
     10,
     11,
     12,
     14
   ],
-  "completed_windows": [],
-  "summary": {},
+  "completed_windows": [
+    {
+      "origin": 9,
+      "position": "DEF",
+      "players": 78,
+      "scores": {
+        "baseline": {
+          "mae": 6.360413696915573,
+          "top5_points_per_pick": 18.6,
+          "picks": [
+            4,
+            504,
+            115,
+            334,
+            229
+          ]
+        },
+        "candidate": {
+          "mae": 6.414761733646009,
+          "top5_points_per_pick": 18.6,
+          "picks": [
+            4,
+            229,
+            504,
+            115,
+            334
+          ]
+        }
+      }
+    },
+    {
+      "origin": 9,
+      "position": "MID",
+      "players": 81,
+      "scores": {
+        "baseline": {
+          "mae": 5.689621382745343,
+          "top5_points_per_pick": 18.6,
+          "picks": [
+            480,
+            13,
+            426,
+            427,
+            627
+          ]
+        },
+        "candidate": {
+          "mae": 5.882583021645207,
+          "top5_points_per_pick": 20.0,
+          "picks": [
+            154,
+            426,
+            40,
+            480,
+            13
+          ]
+        }
+      }
+    }
+  ],
+  "summary": {
+    "DEF": {
+      "origins": 1,
+      "player_origins": 78,
+      "baseline": {
+        "mae": 6.360413696915573,
+        "top5_points_per_pick": 18.6
+      },
+      "candidate": {
+        "mae": 6.414761733646009,
+        "top5_points_per_pick": 18.6
+      }
+    },
+    "MID": {
+      "origins": 1,
+      "player_origins": 81,
+      "baseline": {
+        "mae": 5.689621382745343,
+        "top5_points_per_pick": 18.6
+      },
+      "candidate": {
+        "mae": 5.882583021645207,
+        "top5_points_per_pick": 20.0
+      }
+    }
+  },
   "note": "Overlapping five-GW windows are correlated. Challenger results never automatically change the live model."
 }

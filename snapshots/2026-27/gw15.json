@@ -1,0 +1,3259 @@
+{
+  "schema_version": 1,
+  "season": "2026-27",
+  "origin": 15,
+  "horizon": 5,
+  "cutoff": 1797001592.481826,
+  "deadline": "2026-12-12T13:30:00Z",
+  "models": {
+    "DEF": "ridge_availability vs ridge",
+    "MID": "components_single vs forest"
+  },
+  "code_sha256": "8f63358e74e3742274974c064328386bdd721dc01248f573083a770cd2627a4e",
+  "config_sha256": "8c337743eea03969b8cef4d4d4431d0821577c80d1bfc840e09b6e695b90cdbc",
+  "data_sha256": {
+    "bootstrap-static.json": "d6ebc774afb19f0b3eb34b0dc5be7bdfb62edc3ebc678fccacac4021ee88dde2",
+    "fixtures.json": "80325bd62e52c6f791df816e224844f6799cd3850facb3534ee8f76e65dfd45c",
+    "histories": "098f6708a236ad2bd85e31752101c80af643402a0e7c9242399845400aded03d"
+  },
+  "bootstrap_captured_at": 1797001570.5904734,
+  "defender_context": {
+    "4": {
+      "status": "a",
+      "chance_of_playing_next_round": null,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": null
+    },
+    "5": {
+      "status": "a",
+      "chance_of_playing_next_round": 100,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-07-23T12:01:23.272929Z"
+    },
+    "6": {
+      "status": "a",
+      "chance_of_playing_next_round": 100,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-07-23T12:01:23.289376Z"
+    },
+    "8": {
+      "status": "a",
+      "chance_of_playing_next_round": 100,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-10-24T18:30:08.735545Z"
+    },
+    "9": {
+      "status": "a",
+      "chance_of_playing_next_round": 100,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-10-12T15:00:07.550884Z"
+    },
+    "10": {
+      "status": "a",
+      "chance_of_playing_next_round": 100,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-09-20T19:30:08.247780Z"
+    },
+    "11": {
+      "status": "a",
+      "chance_of_playing_next_round": 100,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-09-04T14:00:08.080310Z"
+    },
+    "31": {
+      "status": "a",
+      "chance_of_playing_next_round": 100,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-11-05T20:30:09.025008Z"
+    },
+    "30": {
+      "status": "u",
+      "chance_of_playing_next_round": 0,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-08-10T14:03:30.089007Z"
+    },
+    "32": {
+      "status": "a",
+      "chance_of_playing_next_round": 100,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": 4,
+      "news_added": "2026-11-15T10:30:05.648897Z"
+    },
+    "33": {
+      "status": "a",
+      "chance_of_playing_next_round": 100,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-12-06T10:00:05.141137Z"
+    },
+    "34": {
+      "status": "a",
+      "chance_of_playing_next_round": 100,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-09-12T18:00:08.712707Z"
+    },
+    "36": {
+      "status": "a",
+      "chance_of_playing_next_round": 100,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-09-12T18:00:08.729468Z"
+    },
+    "37": {
+      "status": "a",
+      "chance_of_playing_next_round": 100,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-11-21T14:30:05.829063Z"
+    },
+    "38": {
+      "status": "u",
+      "chance_of_playing_next_round": 0,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-10-21T13:24:48.628998Z"
+    },
+    "39": {
+      "status": "u",
+      "chance_of_playing_next_round": 0,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-08-19T13:56:46.385411Z"
+    },
+    "596": {
+      "status": "a",
+      "chance_of_playing_next_round": 100,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-10-10T18:00:10.750593Z"
+    },
+    "606": {
+      "status": "a",
+      "chance_of_playing_next_round": null,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": null
+    },
+    "611": {
+      "status": "a",
+      "chance_of_playing_next_round": 100,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-10-17T19:30:10.120990Z"
+    },
+    "630": {
+      "status": "a",
+      "chance_of_playing_next_round": null,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": null
+    },
+    "672": {
+      "status": "a",
+      "chance_of_playing_next_round": null,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": null
+    },
+    "60": {
+      "status": "a",
+      "chance_of_playing_next_round": null,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": null
+    },
+    "61": {
+      "status": "a",
+      "chance_of_playing_next_round": null,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": null
+    },
+    "62": {
+      "status": "a",
+      "chance_of_playing_next_round": null,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": null
+    },
+    "63": {
+      "status": "a",
+      "chance_of_playing_next_round": 100,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-08-06T10:00:10.456051Z"
+    },
+    "64": {
+      "status": "a",
+      "chance_of_playing_next_round": null,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": null
+    },
+    "65": {
+      "status": "i",
+      "chance_of_playing_next_round": 0,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-08-09T08:00:05.645826Z"
+    },
+    "66": {
+      "status": "a",
+      "chance_of_playing_next_round": 100,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-08-15T16:30:07.021055Z"
+    },
+    "566": {
+      "status": "a",
+      "chance_of_playing_next_round": null,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": null
+    },
+    "573": {
+      "status": "i",
+      "chance_of_playing_next_round": 0,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-11-05T21:30:08.441541Z"
+    },
+    "84": {
+      "status": "i",
+      "chance_of_playing_next_round": 0,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-11-16T19:00:05.204970Z"
+    },
+    "85": {
+      "status": "a",
+      "chance_of_playing_next_round": 100,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-08-15T15:30:06.416627Z"
+    },
+    "87": {
+      "status": "a",
+      "chance_of_playing_next_round": null,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": null
+    },
+    "88": {
+      "status": "a",
+      "chance_of_playing_next_round": null,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": null
+    },
+    "89": {
+      "status": "i",
+      "chance_of_playing_next_round": 0,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-10-27T16:30:09.444144Z"
+    },
+    "90": {
+      "status": "i",
+      "chance_of_playing_next_round": 0,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-11-17T11:00:05.107723Z"
+    },
+    "92": {
+      "status": "a",
+      "chance_of_playing_next_round": null,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": null
+    },
+    "93": {
+      "status": "i",
+      "chance_of_playing_next_round": 0,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-12-11T15:00:06.153300Z"
+    },
+    "620": {
+      "status": "a",
+      "chance_of_playing_next_round": null,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": null
+    },
+    "660": {
+      "status": "a",
+      "chance_of_playing_next_round": null,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": null
+    },
+    "113": {
+      "status": "a",
+      "chance_of_playing_next_round": 100,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-10-25T17:30:09.883815Z"
+    },
+    "114": {
+      "status": "a",
+      "chance_of_playing_next_round": 100,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-11-29T15:30:05.876023Z"
+    },
+    "115": {
+      "status": "a",
+      "chance_of_playing_next_round": null,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": 2,
+      "news_added": null
+    },
+    "116": {
+      "status": "i",
+      "chance_of_playing_next_round": 0,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-11-29T14:30:05.705898Z"
+    },
+    "117": {
+      "status": "a",
+      "chance_of_playing_next_round": null,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": null
+    },
+    "118": {
+      "status": "u",
+      "chance_of_playing_next_round": 0,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-09-02T15:38:15.529699Z"
+    },
+    "119": {
+      "status": "a",
+      "chance_of_playing_next_round": 100,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-11-22T16:00:06.170652Z"
+    },
+    "120": {
+      "status": "a",
+      "chance_of_playing_next_round": null,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": null
+    },
+    "130": {
+      "status": "a",
+      "chance_of_playing_next_round": 100,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-11-29T18:30:05.336382Z"
+    },
+    "328": {
+      "status": "a",
+      "chance_of_playing_next_round": 100,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-10-16T17:30:09.428175Z"
+    },
+    "504": {
+      "status": "a",
+      "chance_of_playing_next_round": 100,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-11-29T15:30:06.190202Z"
+    },
+    "614": {
+      "status": "a",
+      "chance_of_playing_next_round": 100,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-11-14T15:00:05.225678Z"
+    },
+    "142": {
+      "status": "i",
+      "chance_of_playing_next_round": 0,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": 3,
+      "news_added": "2026-10-10T13:30:08.699019Z"
+    },
+    "143": {
+      "status": "u",
+      "chance_of_playing_next_round": 0,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-08-10T14:03:50.769483Z"
+    },
+    "144": {
+      "status": "a",
+      "chance_of_playing_next_round": 100,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": 6,
+      "news_added": "2026-10-29T22:00:09.886054Z"
+    },
+    "145": {
+      "status": "a",
+      "chance_of_playing_next_round": 100,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-07-23T12:01:23.464591Z"
+    },
+    "146": {
+      "status": "u",
+      "chance_of_playing_next_round": 0,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-08-25T14:03:47.079414Z"
+    },
+    "148": {
+      "status": "i",
+      "chance_of_playing_next_round": 0,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-10-29T22:00:09.909621Z"
+    },
+    "149": {
+      "status": "a",
+      "chance_of_playing_next_round": null,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": null
+    },
+    "150": {
+      "status": "u",
+      "chance_of_playing_next_round": 0,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-08-29T00:34:23.077418Z"
+    },
+    "151": {
+      "status": "a",
+      "chance_of_playing_next_round": 100,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-11-08T15:00:09.230933Z"
+    },
+    "152": {
+      "status": "a",
+      "chance_of_playing_next_round": 100,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-08-24T18:30:07.421239Z"
+    },
+    "200": {
+      "status": "a",
+      "chance_of_playing_next_round": 100,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-10-28T23:00:10.088612Z"
+    },
+    "561": {
+      "status": "i",
+      "chance_of_playing_next_round": 0,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-12-01T14:30:05.580941Z"
+    },
+    "583": {
+      "status": "a",
+      "chance_of_playing_next_round": 100,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-10-17T12:00:10.154091Z"
+    },
+    "670": {
+      "status": "a",
+      "chance_of_playing_next_round": null,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": null
+    },
+    "91": {
+      "status": "a",
+      "chance_of_playing_next_round": null,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": null
+    },
+    "173": {
+      "status": "a",
+      "chance_of_playing_next_round": 100,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-10-24T17:00:09.115906Z"
+    },
+    "174": {
+      "status": "u",
+      "chance_of_playing_next_round": 0,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-09-02T16:21:03.612394Z"
+    },
+    "175": {
+      "status": "a",
+      "chance_of_playing_next_round": 100,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-09-19T16:00:09.486751Z"
+    },
+    "176": {
+      "status": "a",
+      "chance_of_playing_next_round": null,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": null
+    },
+    "177": {
+      "status": "a",
+      "chance_of_playing_next_round": 100,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-08-27T14:56:28.704361Z"
+    },
+    "178": {
+      "status": "a",
+      "chance_of_playing_next_round": null,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": null
+    },
+    "179": {
+      "status": "a",
+      "chance_of_playing_next_round": null,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": null
+    },
+    "180": {
+      "status": "i",
+      "chance_of_playing_next_round": 0,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-08-27T14:56:28.718566Z"
+    },
+    "181": {
+      "status": "u",
+      "chance_of_playing_next_round": 0,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-08-29T00:35:59.980316Z"
+    },
+    "182": {
+      "status": "i",
+      "chance_of_playing_next_round": 0,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-09-17T07:30:09.329041Z"
+    },
+    "656": {
+      "status": "a",
+      "chance_of_playing_next_round": null,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": null
+    },
+    "153": {
+      "status": "a",
+      "chance_of_playing_next_round": 100,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-11-29T16:30:05.229660Z"
+    },
+    "202": {
+      "status": "a",
+      "chance_of_playing_next_round": null,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": null
+    },
+    "203": {
+      "status": "a",
+      "chance_of_playing_next_round": null,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": null
+    },
+    "204": {
+      "status": "d",
+      "chance_of_playing_next_round": 75,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-12-03T17:00:06.221627Z"
+    },
+    "205": {
+      "status": "u",
+      "chance_of_playing_next_round": 0,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-09-02T16:03:25.710518Z"
+    },
+    "206": {
+      "status": "i",
+      "chance_of_playing_next_round": 0,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-08-22T18:00:07.352049Z"
+    },
+    "207": {
+      "status": "a",
+      "chance_of_playing_next_round": 100,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-11-21T17:30:05.672662Z"
+    },
+    "220": {
+      "status": "u",
+      "chance_of_playing_next_round": 0,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-08-12T14:08:46.501813Z"
+    },
+    "577": {
+      "status": "a",
+      "chance_of_playing_next_round": 100,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-09-21T13:30:09.030724Z"
+    },
+    "588": {
+      "status": "a",
+      "chance_of_playing_next_round": 100,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-10-04T22:00:08.963040Z"
+    },
+    "633": {
+      "status": "a",
+      "chance_of_playing_next_round": null,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": null
+    },
+    "643": {
+      "status": "d",
+      "chance_of_playing_next_round": 75,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-12-10T18:30:06.374420Z"
+    },
+    "229": {
+      "status": "a",
+      "chance_of_playing_next_round": 100,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-11-23T21:00:06.268052Z"
+    },
+    "230": {
+      "status": "a",
+      "chance_of_playing_next_round": 100,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-11-05T16:57:40.272082Z"
+    },
+    "231": {
+      "status": "a",
+      "chance_of_playing_next_round": null,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": null
+    },
+    "232": {
+      "status": "a",
+      "chance_of_playing_next_round": null,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": null
+    },
+    "233": {
+      "status": "a",
+      "chance_of_playing_next_round": 100,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-10-24T19:00:09.907289Z"
+    },
+    "234": {
+      "status": "u",
+      "chance_of_playing_next_round": 0,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-09-02T16:05:23.326971Z"
+    },
+    "235": {
+      "status": "u",
+      "chance_of_playing_next_round": 0,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-09-01T13:23:16.934847Z"
+    },
+    "649": {
+      "status": "a",
+      "chance_of_playing_next_round": null,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": null
+    },
+    "253": {
+      "status": "a",
+      "chance_of_playing_next_round": 100,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-11-27T13:00:06.047138Z"
+    },
+    "254": {
+      "status": "a",
+      "chance_of_playing_next_round": 100,
+      "penalties_order": 3,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-10-09T11:30:11.109085Z"
+    },
+    "255": {
+      "status": "a",
+      "chance_of_playing_next_round": null,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": null
+    },
+    "256": {
+      "status": "a",
+      "chance_of_playing_next_round": 100,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-09-18T12:30:09.546158Z"
+    },
+    "257": {
+      "status": "s",
+      "chance_of_playing_next_round": 0,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-12-06T14:30:06.430550Z"
+    },
+    "258": {
+      "status": "a",
+      "chance_of_playing_next_round": null,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": 4,
+      "news_added": null
+    },
+    "269": {
+      "status": "i",
+      "chance_of_playing_next_round": 0,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-12-06T14:30:06.458086Z"
+    },
+    "610": {
+      "status": "u",
+      "chance_of_playing_next_round": 0,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-08-28T11:30:08.336405Z"
+    },
+    "650": {
+      "status": "a",
+      "chance_of_playing_next_round": 100,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-10-29T08:30:08.436091Z"
+    },
+    "277": {
+      "status": "a",
+      "chance_of_playing_next_round": null,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": null
+    },
+    "278": {
+      "status": "a",
+      "chance_of_playing_next_round": 100,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-08-02T09:00:11.030017Z"
+    },
+    "279": {
+      "status": "a",
+      "chance_of_playing_next_round": 100,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-08-22T17:30:07.668197Z"
+    },
+    "280": {
+      "status": "a",
+      "chance_of_playing_next_round": 100,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-11-29T22:30:05.487081Z"
+    },
+    "281": {
+      "status": "u",
+      "chance_of_playing_next_round": 0,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-09-02T16:09:06.479140Z"
+    },
+    "282": {
+      "status": "a",
+      "chance_of_playing_next_round": 100,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": 4,
+      "news_added": "2026-12-03T20:00:06.178533Z"
+    },
+    "283": {
+      "status": "u",
+      "chance_of_playing_next_round": 0,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-08-02T09:00:11.038361Z"
+    },
+    "284": {
+      "status": "a",
+      "chance_of_playing_next_round": null,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": null
+    },
+    "285": {
+      "status": "a",
+      "chance_of_playing_next_round": 100,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-09-09T13:30:08.327907Z"
+    },
+    "556": {
+      "status": "i",
+      "chance_of_playing_next_round": 0,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-09-17T14:00:26.419938Z"
+    },
+    "585": {
+      "status": "a",
+      "chance_of_playing_next_round": null,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": null
+    },
+    "586": {
+      "status": "a",
+      "chance_of_playing_next_round": 100,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-12-04T18:30:06.286524Z"
+    },
+    "638": {
+      "status": "a",
+      "chance_of_playing_next_round": 100,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-12-03T20:00:06.462766Z"
+    },
+    "259": {
+      "status": "a",
+      "chance_of_playing_next_round": null,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": null
+    },
+    "303": {
+      "status": "a",
+      "chance_of_playing_next_round": null,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": null
+    },
+    "304": {
+      "status": "a",
+      "chance_of_playing_next_round": null,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": null
+    },
+    "305": {
+      "status": "a",
+      "chance_of_playing_next_round": 100,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": 1,
+      "news_added": "2026-11-21T17:00:05.582448Z"
+    },
+    "306": {
+      "status": "a",
+      "chance_of_playing_next_round": null,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": null
+    },
+    "307": {
+      "status": "u",
+      "chance_of_playing_next_round": 0,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-09-04T12:36:56.236331Z"
+    },
+    "308": {
+      "status": "i",
+      "chance_of_playing_next_round": 0,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-12-04T14:30:06.267186Z"
+    },
+    "592": {
+      "status": "a",
+      "chance_of_playing_next_round": null,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": null
+    },
+    "327": {
+      "status": "a",
+      "chance_of_playing_next_round": null,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": null
+    },
+    "329": {
+      "status": "a",
+      "chance_of_playing_next_round": 100,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-08-30T16:00:08.564382Z"
+    },
+    "330": {
+      "status": "a",
+      "chance_of_playing_next_round": 100,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-11-28T16:30:05.673310Z"
+    },
+    "331": {
+      "status": "a",
+      "chance_of_playing_next_round": 100,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-12-02T19:30:06.084503Z"
+    },
+    "332": {
+      "status": "a",
+      "chance_of_playing_next_round": null,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": null
+    },
+    "333": {
+      "status": "u",
+      "chance_of_playing_next_round": 0,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-08-19T13:56:14.645970Z"
+    },
+    "334": {
+      "status": "a",
+      "chance_of_playing_next_round": null,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": null
+    },
+    "598": {
+      "status": "a",
+      "chance_of_playing_next_round": 100,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-10-25T17:00:10.080582Z"
+    },
+    "603": {
+      "status": "a",
+      "chance_of_playing_next_round": null,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": null
+    },
+    "641": {
+      "status": "a",
+      "chance_of_playing_next_round": null,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": null
+    },
+    "356": {
+      "status": "d",
+      "chance_of_playing_next_round": 50,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-12-10T07:00:06.082425Z"
+    },
+    "357": {
+      "status": "a",
+      "chance_of_playing_next_round": 100,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-12-05T12:30:05.588486Z"
+    },
+    "358": {
+      "status": "a",
+      "chance_of_playing_next_round": null,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": 6,
+      "news_added": null
+    },
+    "359": {
+      "status": "a",
+      "chance_of_playing_next_round": 100,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-07-26T08:30:10.078473Z"
+    },
+    "360": {
+      "status": "i",
+      "chance_of_playing_next_round": 0,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-07-23T12:01:23.565711Z"
+    },
+    "361": {
+      "status": "a",
+      "chance_of_playing_next_round": null,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": null
+    },
+    "362": {
+      "status": "a",
+      "chance_of_playing_next_round": 100,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-10-06T00:30:10.323830Z"
+    },
+    "363": {
+      "status": "i",
+      "chance_of_playing_next_round": 0,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-07-23T12:01:23.596909Z"
+    },
+    "364": {
+      "status": "a",
+      "chance_of_playing_next_round": null,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": 5,
+      "news_added": null
+    },
+    "365": {
+      "status": "u",
+      "chance_of_playing_next_round": 0,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-08-26T14:05:26.748768Z"
+    },
+    "579": {
+      "status": "a",
+      "chance_of_playing_next_round": null,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": null
+    },
+    "678": {
+      "status": "a",
+      "chance_of_playing_next_round": null,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": null
+    },
+    "387": {
+      "status": "a",
+      "chance_of_playing_next_round": 100,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-10-19T15:30:09.078291Z"
+    },
+    "388": {
+      "status": "a",
+      "chance_of_playing_next_round": 100,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-11-07T21:30:08.741792Z"
+    },
+    "389": {
+      "status": "a",
+      "chance_of_playing_next_round": 100,
+      "penalties_order": 4,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-11-20T15:30:06.460505Z"
+    },
+    "390": {
+      "status": "a",
+      "chance_of_playing_next_round": null,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": null
+    },
+    "391": {
+      "status": "a",
+      "chance_of_playing_next_round": 100,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-11-07T21:30:08.752464Z"
+    },
+    "392": {
+      "status": "a",
+      "chance_of_playing_next_round": null,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": null
+    },
+    "393": {
+      "status": "a",
+      "chance_of_playing_next_round": 100,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-11-20T15:30:06.486420Z"
+    },
+    "394": {
+      "status": "u",
+      "chance_of_playing_next_round": 0,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-08-18T14:11:56.324656Z"
+    },
+    "395": {
+      "status": "a",
+      "chance_of_playing_next_round": null,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": null
+    },
+    "396": {
+      "status": "a",
+      "chance_of_playing_next_round": null,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": null
+    },
+    "622": {
+      "status": "a",
+      "chance_of_playing_next_round": null,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": null
+    },
+    "416": {
+      "status": "a",
+      "chance_of_playing_next_round": 100,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-07-23T12:01:23.690880Z"
+    },
+    "417": {
+      "status": "a",
+      "chance_of_playing_next_round": null,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": null
+    },
+    "418": {
+      "status": "a",
+      "chance_of_playing_next_round": 100,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-12-05T19:00:06.023910Z"
+    },
+    "419": {
+      "status": "d",
+      "chance_of_playing_next_round": 25,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-12-07T15:00:06.115927Z"
+    },
+    "420": {
+      "status": "i",
+      "chance_of_playing_next_round": 0,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-12-05T17:00:06.700257Z"
+    },
+    "421": {
+      "status": "a",
+      "chance_of_playing_next_round": 100,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-11-20T17:30:06.088714Z"
+    },
+    "422": {
+      "status": "a",
+      "chance_of_playing_next_round": 100,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-11-30T16:30:06.615649Z"
+    },
+    "423": {
+      "status": "a",
+      "chance_of_playing_next_round": 100,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": 4,
+      "news_added": "2026-12-05T22:30:06.051830Z"
+    },
+    "424": {
+      "status": "a",
+      "chance_of_playing_next_round": null,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": null
+    },
+    "425": {
+      "status": "u",
+      "chance_of_playing_next_round": 0,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-08-18T14:12:31.904433Z"
+    },
+    "445": {
+      "status": "a",
+      "chance_of_playing_next_round": null,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": null
+    },
+    "446": {
+      "status": "a",
+      "chance_of_playing_next_round": 100,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-08-15T16:30:07.209742Z"
+    },
+    "447": {
+      "status": "a",
+      "chance_of_playing_next_round": null,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": null
+    },
+    "448": {
+      "status": "a",
+      "chance_of_playing_next_round": 100,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-08-23T18:00:08.367241Z"
+    },
+    "449": {
+      "status": "a",
+      "chance_of_playing_next_round": 100,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": 1,
+      "news_added": "2026-11-21T19:30:06.216627Z"
+    },
+    "450": {
+      "status": "i",
+      "chance_of_playing_next_round": 0,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-12-06T14:30:06.617747Z"
+    },
+    "451": {
+      "status": "u",
+      "chance_of_playing_next_round": 0,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-08-12T14:05:29.224600Z"
+    },
+    "593": {
+      "status": "s",
+      "chance_of_playing_next_round": 0,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-12-06T15:00:05.854343Z"
+    },
+    "609": {
+      "status": "u",
+      "chance_of_playing_next_round": 0,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-09-11T14:41:57.406766Z"
+    },
+    "663": {
+      "status": "a",
+      "chance_of_playing_next_round": null,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": null
+    },
+    "201": {
+      "status": "a",
+      "chance_of_playing_next_round": null,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": null
+    },
+    "469": {
+      "status": "a",
+      "chance_of_playing_next_round": 100,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": 4,
+      "news_added": "2026-11-16T19:00:05.480350Z"
+    },
+    "470": {
+      "status": "u",
+      "chance_of_playing_next_round": 0,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-09-02T16:19:54.503286Z"
+    },
+    "471": {
+      "status": "a",
+      "chance_of_playing_next_round": 100,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-12-02T19:30:06.130822Z"
+    },
+    "472": {
+      "status": "a",
+      "chance_of_playing_next_round": 100,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-07-23T12:01:23.801183Z"
+    },
+    "473": {
+      "status": "a",
+      "chance_of_playing_next_round": null,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": null
+    },
+    "474": {
+      "status": "a",
+      "chance_of_playing_next_round": 100,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-09-12T14:00:09.724349Z"
+    },
+    "475": {
+      "status": "i",
+      "chance_of_playing_next_round": 0,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-07-23T12:01:23.816304Z"
+    },
+    "476": {
+      "status": "a",
+      "chance_of_playing_next_round": null,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": null
+    },
+    "477": {
+      "status": "u",
+      "chance_of_playing_next_round": 0,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-09-02T16:19:54.536676Z"
+    },
+    "478": {
+      "status": "a",
+      "chance_of_playing_next_round": null,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": null
+    },
+    "479": {
+      "status": "u",
+      "chance_of_playing_next_round": 0,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-09-01T13:16:05.383880Z"
+    },
+    "581": {
+      "status": "a",
+      "chance_of_playing_next_round": null,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": null
+    },
+    "112": {
+      "status": "a",
+      "chance_of_playing_next_round": 100,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-09-30T16:00:09.552205Z"
+    },
+    "147": {
+      "status": "a",
+      "chance_of_playing_next_round": 100,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-11-20T15:30:06.265590Z"
+    },
+    "498": {
+      "status": "a",
+      "chance_of_playing_next_round": null,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": null
+    },
+    "499": {
+      "status": "a",
+      "chance_of_playing_next_round": 100,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": 1,
+      "news_added": "2026-09-19T12:00:08.823872Z"
+    },
+    "500": {
+      "status": "u",
+      "chance_of_playing_next_round": 0,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-08-17T13:49:05.465401Z"
+    },
+    "502": {
+      "status": "a",
+      "chance_of_playing_next_round": 100,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-10-19T22:30:08.861525Z"
+    },
+    "503": {
+      "status": "a",
+      "chance_of_playing_next_round": 100,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-08-21T15:00:07.610517Z"
+    },
+    "505": {
+      "status": "u",
+      "chance_of_playing_next_round": 0,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-08-18T14:13:08.454214Z"
+    },
+    "506": {
+      "status": "a",
+      "chance_of_playing_next_round": 100,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-10-19T22:30:08.875960Z"
+    },
+    "507": {
+      "status": "u",
+      "chance_of_playing_next_round": 0,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-08-18T14:13:08.474144Z"
+    },
+    "508": {
+      "status": "a",
+      "chance_of_playing_next_round": null,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": null
+    },
+    "509": {
+      "status": "a",
+      "chance_of_playing_next_round": null,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": null
+    },
+    "510": {
+      "status": "a",
+      "chance_of_playing_next_round": null,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": null
+    },
+    "511": {
+      "status": "u",
+      "chance_of_playing_next_round": 0,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-09-01T13:24:26.858636Z"
+    },
+    "501": {
+      "status": "a",
+      "chance_of_playing_next_round": 100,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-11-21T17:00:05.766153Z"
+    },
+    "532": {
+      "status": "i",
+      "chance_of_playing_next_round": 0,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-09-25T21:30:10.370384Z"
+    },
+    "533": {
+      "status": "a",
+      "chance_of_playing_next_round": 100,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-12-02T21:30:06.432169Z"
+    },
+    "534": {
+      "status": "a",
+      "chance_of_playing_next_round": null,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": 3,
+      "news_added": null
+    },
+    "535": {
+      "status": "d",
+      "chance_of_playing_next_round": 75,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-11-30T18:00:06.452930Z"
+    },
+    "536": {
+      "status": "d",
+      "chance_of_playing_next_round": 75,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-12-11T07:30:06.365141Z"
+    },
+    "537": {
+      "status": "u",
+      "chance_of_playing_next_round": 0,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-08-29T00:34:52.425076Z"
+    },
+    "538": {
+      "status": "u",
+      "chance_of_playing_next_round": 0,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-08-12T14:08:03.081789Z"
+    },
+    "539": {
+      "status": "a",
+      "chance_of_playing_next_round": null,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": null
+    },
+    "540": {
+      "status": "u",
+      "chance_of_playing_next_round": 0,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-08-12T14:08:03.097784Z"
+    },
+    "541": {
+      "status": "s",
+      "chance_of_playing_next_round": 0,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-11-29T15:30:06.231871Z"
+    },
+    "612": {
+      "status": "a",
+      "chance_of_playing_next_round": 100,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": "2026-11-26T21:00:06.487816Z"
+    },
+    "677": {
+      "status": "a",
+      "chance_of_playing_next_round": null,
+      "penalties_order": null,
+      "corners_and_indirect_freekicks_order": null,
+      "news_added": null
+    }
+  },
+  "predictions": [
+    {
+      "id": 13,
+      "name": "Rice",
+      "position": "MID",
+      "price": 7.4,
+      "baseline": 12.31234621735556,
+      "candidate": 14.527228390778554
+    },
+    {
+      "id": 14,
+      "name": "Eze",
+      "position": "MID",
+      "price": 6.2,
+      "baseline": 12.77892857016095,
+      "candidate": 13.29891568611682
+    },
+    {
+      "id": 15,
+      "name": "\u00d8degaard",
+      "position": "MID",
+      "price": 6.6,
+      "baseline": 18.121134256877458,
+      "candidate": 16.66126572464808
+    },
+    {
+      "id": 16,
+      "name": "Madueke",
+      "position": "MID",
+      "price": 6.2,
+      "baseline": 13.874023702836118,
+      "candidate": 16.830814633753395
+    },
+    {
+      "id": 452,
+      "name": "Bruno G.",
+      "position": "MID",
+      "price": 6.7,
+      "baseline": 18.286825990829893,
+      "candidate": 15.496226118181738
+    },
+    {
+      "id": 45,
+      "name": "McGinn",
+      "position": "MID",
+      "price": 5.5,
+      "baseline": 16.624991467796256,
+      "candidate": 13.638348822362143
+    },
+    {
+      "id": 47,
+      "name": "Kamara",
+      "position": "MID",
+      "price": 5.0,
+      "baseline": 11.882139839670915,
+      "candidate": 10.772549345793202
+    },
+    {
+      "id": 52,
+      "name": "Alysson",
+      "position": "MID",
+      "price": 5.0,
+      "baseline": 13.370859823255783,
+      "candidate": 11.549000034404346
+    },
+    {
+      "id": 53,
+      "name": "Manzambi",
+      "position": "MID",
+      "price": 6.3,
+      "baseline": 14.94765790725756,
+      "candidate": 14.551839854530536
+    },
+    {
+      "id": 67,
+      "name": "Rayan",
+      "position": "MID",
+      "price": 6.3,
+      "baseline": 13.635731351728674,
+      "candidate": 14.87096024205638
+    },
+    {
+      "id": 68,
+      "name": "Tavernier",
+      "position": "MID",
+      "price": 7.0,
+      "baseline": 18.306472568678718,
+      "candidate": 16.870787960915994
+    },
+    {
+      "id": 70,
+      "name": "Kluivert",
+      "position": "MID",
+      "price": 5.9,
+      "baseline": 11.89498676924447,
+      "candidate": 12.014192937793368
+    },
+    {
+      "id": 73,
+      "name": "Adams",
+      "position": "MID",
+      "price": 5.0,
+      "baseline": 11.260448342719716,
+      "candidate": 12.83467883260886
+    },
+    {
+      "id": 86,
+      "name": "Lewis-Potter",
+      "position": "MID",
+      "price": 5.5,
+      "baseline": 17.706468753745177,
+      "candidate": 15.928887761227546
+    },
+    {
+      "id": 94,
+      "name": "Schade",
+      "position": "MID",
+      "price": 5.9,
+      "baseline": 12.330499457476424,
+      "candidate": 12.19651173052575
+    },
+    {
+      "id": 95,
+      "name": "O.Dango",
+      "position": "MID",
+      "price": 6.2,
+      "baseline": 15.060198408568512,
+      "candidate": 15.539358521874975
+    },
+    {
+      "id": 96,
+      "name": "Damsgaard",
+      "position": "MID",
+      "price": 5.2,
+      "baseline": 13.653819119676738,
+      "candidate": 13.215494745216198
+    },
+    {
+      "id": 98,
+      "name": "Janelt",
+      "position": "MID",
+      "price": 5.0,
+      "baseline": 14.67941070361819,
+      "candidate": 14.668415212394272
+    },
+    {
+      "id": 105,
+      "name": "Anthony",
+      "position": "MID",
+      "price": 5.9,
+      "baseline": 13.19855622796402,
+      "candidate": 14.350885717927612
+    },
+    {
+      "id": 565,
+      "name": "M.Sangar\u00e9",
+      "position": "MID",
+      "price": 5.3,
+      "baseline": 11.407214616747364,
+      "candidate": 10.443824564781746
+    },
+    {
+      "id": 124,
+      "name": "Gro\u00df",
+      "position": "MID",
+      "price": 6.4,
+      "baseline": 20.452504035221477,
+      "candidate": 20.064761170403074
+    },
+    {
+      "id": 127,
+      "name": "Gomez",
+      "position": "MID",
+      "price": 5.1,
+      "baseline": 17.94964644068273,
+      "candidate": 15.554102076634491
+    },
+    {
+      "id": 129,
+      "name": "Ayari",
+      "position": "MID",
+      "price": 5.4,
+      "baseline": 14.542157484583491,
+      "candidate": 13.58807578242821
+    },
+    {
+      "id": 639,
+      "name": "Andr\u00e9s",
+      "position": "MID",
+      "price": 5.5,
+      "baseline": 13.602841116180135,
+      "candidate": 15.178989405075663
+    },
+    {
+      "id": 40,
+      "name": "Rogers",
+      "position": "MID",
+      "price": 8.1,
+      "baseline": 18.703374109406308,
+      "candidate": 19.65544764371569
+    },
+    {
+      "id": 101,
+      "name": "Henderson",
+      "position": "MID",
+      "price": 4.9,
+      "baseline": 12.07290678401982,
+      "candidate": 10.741747414553256
+    },
+    {
+      "id": 154,
+      "name": "Palmer",
+      "position": "MID",
+      "price": 9.6,
+      "baseline": 18.35073072448563,
+      "candidate": 19.870854207695107
+    },
+    {
+      "id": 156,
+      "name": "Neto",
+      "position": "MID",
+      "price": 6.5,
+      "baseline": 16.859569825714914,
+      "candidate": 14.15383491291357
+    },
+    {
+      "id": 159,
+      "name": "Caicedo",
+      "position": "MID",
+      "price": 5.3,
+      "baseline": 13.027035894076201,
+      "candidate": 12.701133733243426
+    },
+    {
+      "id": 161,
+      "name": "Lavia",
+      "position": "MID",
+      "price": 5.0,
+      "baseline": 13.957687832898001,
+      "candidate": 14.713062011361473
+    },
+    {
+      "id": 183,
+      "name": "Rudoni",
+      "position": "MID",
+      "price": 5.0,
+      "baseline": 19.199721899426606,
+      "candidate": 14.857590047045223
+    },
+    {
+      "id": 185,
+      "name": "Sakamoto",
+      "position": "MID",
+      "price": 4.8,
+      "baseline": 11.038338890204221,
+      "candidate": 12.383566444513495
+    },
+    {
+      "id": 188,
+      "name": "Torp",
+      "position": "MID",
+      "price": 5.3,
+      "baseline": 9.791549960226659,
+      "candidate": 11.491828573085707
+    },
+    {
+      "id": 655,
+      "name": "Gboho",
+      "position": "MID",
+      "price": 5.5,
+      "baseline": 10.193322163576358,
+      "candidate": 10.724050087199108
+    },
+    {
+      "id": 210,
+      "name": "Wharton",
+      "position": "MID",
+      "price": 5.3,
+      "baseline": 14.747117892204857,
+      "candidate": 13.402514514545114
+    },
+    {
+      "id": 211,
+      "name": "Yeremy",
+      "position": "MID",
+      "price": 5.5,
+      "baseline": 16.802093581641397,
+      "candidate": 13.967274831281074
+    },
+    {
+      "id": 214,
+      "name": "Kamada",
+      "position": "MID",
+      "price": 5.0,
+      "baseline": 14.843525533552361,
+      "candidate": 13.234550622071719
+    },
+    {
+      "id": 241,
+      "name": "McNeil",
+      "position": "MID",
+      "price": 5.2,
+      "baseline": 9.227346774427637,
+      "candidate": 9.204849875672082
+    },
+    {
+      "id": 236,
+      "name": "Dewsbury-Hall",
+      "position": "MID",
+      "price": 6.7,
+      "baseline": 20.032563631261517,
+      "candidate": 16.759750583206024
+    },
+    {
+      "id": 238,
+      "name": "Grealish",
+      "position": "MID",
+      "price": 6.5,
+      "baseline": 10.74928992759787,
+      "candidate": 11.8032425127871
+    },
+    {
+      "id": 239,
+      "name": "Garner",
+      "position": "MID",
+      "price": 6.0,
+      "baseline": 13.646225769494732,
+      "candidate": 14.896922846968952
+    },
+    {
+      "id": 246,
+      "name": "R\u00f6hl",
+      "position": "MID",
+      "price": 4.9,
+      "baseline": 9.65063894593646,
+      "candidate": 9.661546422948444
+    },
+    {
+      "id": 247,
+      "name": "Hackney",
+      "position": "MID",
+      "price": 5.3,
+      "baseline": 10.14526579438661,
+      "candidate": 9.450198752303212
+    },
+    {
+      "id": 261,
+      "name": "Iwobi",
+      "position": "MID",
+      "price": 5.4,
+      "baseline": 13.528033306419884,
+      "candidate": 11.401592580505788
+    },
+    {
+      "id": 265,
+      "name": "Berge",
+      "position": "MID",
+      "price": 4.8,
+      "baseline": 13.735807107909691,
+      "candidate": 13.374665094279921
+    },
+    {
+      "id": 268,
+      "name": "King",
+      "position": "MID",
+      "price": 5.3,
+      "baseline": 12.334670869390555,
+      "candidate": 12.447524959326678
+    },
+    {
+      "id": 580,
+      "name": "Charles",
+      "position": "MID",
+      "price": 4.9,
+      "baseline": 14.929383371625674,
+      "candidate": 14.715757544455784
+    },
+    {
+      "id": 286,
+      "name": "Belloumi",
+      "position": "MID",
+      "price": 5.2,
+      "baseline": 13.914443663577625,
+      "candidate": 11.980163703495137
+    },
+    {
+      "id": 290,
+      "name": "Slater",
+      "position": "MID",
+      "price": 4.5,
+      "baseline": 14.37681890434701,
+      "candidate": 13.420012604012218
+    },
+    {
+      "id": 576,
+      "name": "Stroud",
+      "position": "MID",
+      "price": 4.9,
+      "baseline": 9.429705432015949,
+      "candidate": 9.417777673716218
+    },
+    {
+      "id": 589,
+      "name": "Gourna-Douath",
+      "position": "MID",
+      "price": 4.9,
+      "baseline": 9.375748139446095,
+      "candidate": 9.181435538852018
+    },
+    {
+      "id": 642,
+      "name": "Thomas",
+      "position": "MID",
+      "price": 5.5,
+      "baseline": 10.562193366239125,
+      "candidate": 11.185265567138254
+    },
+    {
+      "id": 267,
+      "name": "Luki\u0107",
+      "position": "MID",
+      "price": 4.9,
+      "baseline": 10.72245824671567,
+      "candidate": 11.287067509012854
+    },
+    {
+      "id": 315,
+      "name": "Fatawu",
+      "position": "MID",
+      "price": 5.4,
+      "baseline": 10.471120755499946,
+      "candidate": 10.98566846990186
+    },
+    {
+      "id": 591,
+      "name": "Enciso",
+      "position": "MID",
+      "price": 5.5,
+      "baseline": 14.571257345677713,
+      "candidate": 14.455424851480009
+    },
+    {
+      "id": 619,
+      "name": "Palacios",
+      "position": "MID",
+      "price": 5.0,
+      "baseline": 12.053190675163863,
+      "candidate": 10.914022682557714
+    },
+    {
+      "id": 336,
+      "name": "Okafor",
+      "position": "MID",
+      "price": 5.8,
+      "baseline": 11.703230737561215,
+      "candidate": 11.753420533029614
+    },
+    {
+      "id": 338,
+      "name": "Ampadu",
+      "position": "MID",
+      "price": 5.3,
+      "baseline": 15.124399461946487,
+      "candidate": 14.286077047792338
+    },
+    {
+      "id": 339,
+      "name": "Longstaff",
+      "position": "MID",
+      "price": 4.8,
+      "baseline": 11.568888370086054,
+      "candidate": 11.97428455535199
+    },
+    {
+      "id": 345,
+      "name": "Tanaka",
+      "position": "MID",
+      "price": 4.9,
+      "baseline": 12.245793014214168,
+      "candidate": 12.751878574110659
+    },
+    {
+      "id": 366,
+      "name": "Wirtz",
+      "position": "MID",
+      "price": 7.9,
+      "baseline": 19.441144327077403,
+      "candidate": 22.477769859782605
+    },
+    {
+      "id": 368,
+      "name": "Szoboszlai",
+      "position": "MID",
+      "price": 6.8,
+      "baseline": 19.6074155216728,
+      "candidate": 17.285110795129132
+    },
+    {
+      "id": 372,
+      "name": "Mac Allister",
+      "position": "MID",
+      "price": 5.4,
+      "baseline": 11.976706713548797,
+      "candidate": 12.023194359553093
+    },
+    {
+      "id": 627,
+      "name": "Barcola",
+      "position": "MID",
+      "price": 8.1,
+      "baseline": 17.99180171059942,
+      "candidate": 17.258356736314635
+    },
+    {
+      "id": 155,
+      "name": "Enzo",
+      "position": "MID",
+      "price": 6.8,
+      "baseline": 15.906626898384188,
+      "candidate": 12.502847265600641
+    },
+    {
+      "id": 237,
+      "name": "Ndiaye",
+      "position": "MID",
+      "price": 5.7,
+      "baseline": 16.41540867265477,
+      "candidate": 14.322010178251128
+    },
+    {
+      "id": 400,
+      "name": "Doku",
+      "position": "MID",
+      "price": 7.5,
+      "baseline": 18.52050249264553,
+      "candidate": 15.713653657804286
+    },
+    {
+      "id": 481,
+      "name": "Anderson",
+      "position": "MID",
+      "price": 6.2,
+      "baseline": 12.047606103491558,
+      "candidate": 14.981315693760031
+    },
+    {
+      "id": 616,
+      "name": "Bouaddi",
+      "position": "MID",
+      "price": 5.5,
+      "baseline": 12.327318530640383,
+      "candidate": 11.672242490972607
+    },
+    {
+      "id": 43,
+      "name": "Tielemans",
+      "position": "MID",
+      "price": 5.6,
+      "baseline": 13.9297323129239,
+      "candidate": 13.191596321121873
+    },
+    {
+      "id": 426,
+      "name": "B.Fernandes",
+      "position": "MID",
+      "price": 11.6,
+      "baseline": 21.887323664890143,
+      "candidate": 25.033106172961816
+    },
+    {
+      "id": 427,
+      "name": "Mbeumo",
+      "position": "MID",
+      "price": 7.7,
+      "baseline": 16.17436680921016,
+      "candidate": 12.683202292722928
+    },
+    {
+      "id": 428,
+      "name": "Cunha",
+      "position": "MID",
+      "price": 7.7,
+      "baseline": 16.65176866141272,
+      "candidate": 12.905917598734025
+    },
+    {
+      "id": 432,
+      "name": "Mainoo",
+      "position": "MID",
+      "price": 5.5,
+      "baseline": 13.385033123615504,
+      "candidate": 12.910103515130531
+    },
+    {
+      "id": 453,
+      "name": "Barnes",
+      "position": "MID",
+      "price": 6.3,
+      "baseline": 17.30510681262346,
+      "candidate": 18.180494150314093
+    },
+    {
+      "id": 454,
+      "name": "Elanga",
+      "position": "MID",
+      "price": 6.0,
+      "baseline": 13.012569886122227,
+      "candidate": 12.096159809681804
+    },
+    {
+      "id": 456,
+      "name": "J.Ramsey",
+      "position": "MID",
+      "price": 4.8,
+      "baseline": 9.591327088263473,
+      "candidate": 9.959069541520059
+    },
+    {
+      "id": 459,
+      "name": "L.Miley",
+      "position": "MID",
+      "price": 5.5,
+      "baseline": 11.915662978185328,
+      "candidate": 11.492070408982325
+    },
+    {
+      "id": 460,
+      "name": "Willock",
+      "position": "MID",
+      "price": 5.0,
+      "baseline": 13.13313981482103,
+      "candidate": 12.359669484960957
+    },
+    {
+      "id": 480,
+      "name": "Gibbs-White",
+      "position": "MID",
+      "price": 7.9,
+      "baseline": 19.930659438329922,
+      "candidate": 19.970634422843077
+    },
+    {
+      "id": 489,
+      "name": "Yates",
+      "position": "MID",
+      "price": 4.3,
+      "baseline": 9.726146416814373,
+      "candidate": 9.713040195075394
+    },
+    {
+      "id": 558,
+      "name": "Schlager",
+      "position": "MID",
+      "price": 4.9,
+      "baseline": 11.5707887946532,
+      "candidate": 12.94647144831163
+    },
+    {
+      "id": 455,
+      "name": "Tonali",
+      "position": "MID",
+      "price": 5.3,
+      "baseline": 13.93582676345838,
+      "candidate": 12.963733957421029
+    },
+    {
+      "id": 512,
+      "name": "Kudus",
+      "position": "MID",
+      "price": 6.5,
+      "baseline": 18.345397461111855,
+      "candidate": 14.233874493446258
+    },
+    {
+      "id": 522,
+      "name": "Gray",
+      "position": "MID",
+      "price": 4.9,
+      "baseline": 10.974161573972617,
+      "candidate": 9.128281464662766
+    },
+    {
+      "id": 601,
+      "name": "Williams-Barnett",
+      "position": "MID",
+      "price": 4.4,
+      "baseline": 10.052895950553825,
+      "candidate": 8.909227715093438
+    },
+    {
+      "id": 545,
+      "name": "Sadiki",
+      "position": "MID",
+      "price": 4.8,
+      "baseline": 12.713742487616475,
+      "candidate": 13.961567101387871
+    },
+    {
+      "id": 549,
+      "name": "Talbi",
+      "position": "MID",
+      "price": 5.2,
+      "baseline": 8.929182001443346,
+      "candidate": 12.319923445293895
+    },
+    {
+      "id": 613,
+      "name": "Ahoka",
+      "position": "MID",
+      "price": 4.4,
+      "baseline": 10.110451167875011,
+      "candidate": 15.48458480913241
+    },
+    {
+      "id": 4,
+      "name": "Gabriel",
+      "position": "DEF",
+      "price": 8.2,
+      "baseline": 24.35377654527023,
+      "candidate": 25.61666356836777
+    },
+    {
+      "id": 5,
+      "name": "J.Timber",
+      "position": "DEF",
+      "price": 6.5,
+      "baseline": 15.31656526158854,
+      "candidate": 16.59305703500404
+    },
+    {
+      "id": 8,
+      "name": "Calafiori",
+      "position": "DEF",
+      "price": 5.7,
+      "baseline": 14.767730814167674,
+      "candidate": 16.789679197384572
+    },
+    {
+      "id": 31,
+      "name": "Konsa",
+      "position": "DEF",
+      "price": 4.8,
+      "baseline": 14.931537301497961,
+      "candidate": 16.613865364029692
+    },
+    {
+      "id": 34,
+      "name": "Pau",
+      "position": "DEF",
+      "price": 4.4,
+      "baseline": 10.589513808167498,
+      "candidate": 11.456703209459615
+    },
+    {
+      "id": 36,
+      "name": "Maatsen",
+      "position": "DEF",
+      "price": 4.4,
+      "baseline": 10.656628322559934,
+      "candidate": 11.452434215985118
+    },
+    {
+      "id": 37,
+      "name": "Lindel\u00f6f",
+      "position": "DEF",
+      "price": 4.5,
+      "baseline": 11.882764456004589,
+      "candidate": 12.81676604206608
+    },
+    {
+      "id": 630,
+      "name": "Harwood-Bellis",
+      "position": "DEF",
+      "price": 4.5,
+      "baseline": 7.979214827262757,
+      "candidate": 7.81939588484845
+    },
+    {
+      "id": 60,
+      "name": "Hill",
+      "position": "DEF",
+      "price": 5.8,
+      "baseline": 20.88603674086893,
+      "candidate": 21.59967211408627
+    },
+    {
+      "id": 61,
+      "name": "Truffert",
+      "position": "DEF",
+      "price": 5.4,
+      "baseline": 16.589303046329356,
+      "candidate": 17.124773376469143
+    },
+    {
+      "id": 64,
+      "name": "Smith",
+      "position": "DEF",
+      "price": 4.5,
+      "baseline": 12.655420383662843,
+      "candidate": 12.788852157965133
+    },
+    {
+      "id": 566,
+      "name": "Silva",
+      "position": "DEF",
+      "price": 5.2,
+      "baseline": 19.976294444126847,
+      "candidate": 20.221012902780515
+    },
+    {
+      "id": 85,
+      "name": "Van den Berg",
+      "position": "DEF",
+      "price": 4.9,
+      "baseline": 14.850816784883168,
+      "candidate": 15.66358081442993
+    },
+    {
+      "id": 87,
+      "name": "Ajer",
+      "position": "DEF",
+      "price": 4.6,
+      "baseline": 20.1110482409107,
+      "candidate": 20.402875344251836
+    },
+    {
+      "id": 88,
+      "name": "Kayode",
+      "position": "DEF",
+      "price": 4.5,
+      "baseline": 16.546105344783356,
+      "candidate": 16.707358304180584
+    },
+    {
+      "id": 115,
+      "name": "De Cuyper",
+      "position": "DEF",
+      "price": 5.6,
+      "baseline": 21.504418452332708,
+      "candidate": 22.614312685144917
+    },
+    {
+      "id": 119,
+      "name": "Costinha",
+      "position": "DEF",
+      "price": 4.5,
+      "baseline": 12.32965064938716,
+      "candidate": 13.008131666024921
+    },
+    {
+      "id": 504,
+      "name": "Vuskovic",
+      "position": "DEF",
+      "price": 5.4,
+      "baseline": 18.811997876673214,
+      "candidate": 20.65222349642823
+    },
+    {
+      "id": 149,
+      "name": "Colwill",
+      "position": "DEF",
+      "price": 4.8,
+      "baseline": 13.711662856721611,
+      "candidate": 14.01842082438915
+    },
+    {
+      "id": 151,
+      "name": "Acheampong",
+      "position": "DEF",
+      "price": 4.5,
+      "baseline": 12.729744692564484,
+      "candidate": 13.703914010047008
+    },
+    {
+      "id": 583,
+      "name": "Chavarria",
+      "position": "DEF",
+      "price": 4.9,
+      "baseline": 11.677533508763268,
+      "candidate": 12.50768486482802
+    },
+    {
+      "id": 91,
+      "name": "Pinnock",
+      "position": "DEF",
+      "price": 4.5,
+      "baseline": 13.687789209598233,
+      "candidate": 13.748722767060631
+    },
+    {
+      "id": 173,
+      "name": "Thomas",
+      "position": "DEF",
+      "price": 4.0,
+      "baseline": 11.357939593888073,
+      "candidate": 12.23100449978844
+    },
+    {
+      "id": 175,
+      "name": "van Ewijk",
+      "position": "DEF",
+      "price": 3.9,
+      "baseline": 10.445098151399813,
+      "candidate": 10.959605042146983
+    },
+    {
+      "id": 656,
+      "name": "Mfuni",
+      "position": "DEF",
+      "price": 4.0,
+      "baseline": 12.77190320201078,
+      "candidate": 12.457594683408203
+    },
+    {
+      "id": 153,
+      "name": "Disasi",
+      "position": "DEF",
+      "price": 4.4,
+      "baseline": 8.456551490302042,
+      "candidate": 9.407339393321859
+    },
+    {
+      "id": 202,
+      "name": "Richards",
+      "position": "DEF",
+      "price": 4.9,
+      "baseline": 15.140462147458344,
+      "candidate": 15.545739271347097
+    },
+    {
+      "id": 204,
+      "name": "Mitchell",
+      "position": "DEF",
+      "price": 4.3,
+      "baseline": 8.899585081102241,
+      "candidate": 7.872027448947183
+    },
+    {
+      "id": 230,
+      "name": "Branthwaite",
+      "position": "DEF",
+      "price": 5.5,
+      "baseline": 18.595757209129147,
+      "candidate": 19.296156185178393
+    },
+    {
+      "id": 232,
+      "name": "O'Brien",
+      "position": "DEF",
+      "price": 4.8,
+      "baseline": 10.175657805474147,
+      "candidate": 9.639282540971388
+    },
+    {
+      "id": 233,
+      "name": "Mykolenko",
+      "position": "DEF",
+      "price": 4.5,
+      "baseline": 13.07612666824053,
+      "candidate": 14.021832661599197
+    },
+    {
+      "id": 254,
+      "name": "Robinson",
+      "position": "DEF",
+      "price": 4.4,
+      "baseline": 12.352149223774447,
+      "candidate": 12.891614039518132
+    },
+    {
+      "id": 256,
+      "name": "Tete",
+      "position": "DEF",
+      "price": 4.4,
+      "baseline": 10.519180162720543,
+      "candidate": 10.325040359922683
+    },
+    {
+      "id": 257,
+      "name": "Bassey",
+      "position": "DEF",
+      "price": 4.5,
+      "baseline": 13.972810941691586,
+      "candidate": 8.453377590381795
+    },
+    {
+      "id": 269,
+      "name": "Sessegnon",
+      "position": "DEF",
+      "price": 4.3,
+      "baseline": 7.384992468498638,
+      "candidate": 1.8049006468875692
+    },
+    {
+      "id": 650,
+      "name": "Affengruber",
+      "position": "DEF",
+      "price": 4.5,
+      "baseline": 14.116361349695465,
+      "candidate": 15.204257959902119
+    },
+    {
+      "id": 277,
+      "name": "Egan",
+      "position": "DEF",
+      "price": 3.9,
+      "baseline": 10.932998300256333,
+      "candidate": 11.02735879728316
+    },
+    {
+      "id": 279,
+      "name": "Ajayi",
+      "position": "DEF",
+      "price": 4.2,
+      "baseline": 15.46470286882705,
+      "candidate": 15.886600557661975
+    },
+    {
+      "id": 586,
+      "name": "Mendy",
+      "position": "DEF",
+      "price": 4.1,
+      "baseline": 14.293367533691654,
+      "candidate": 14.42962447566173
+    },
+    {
+      "id": 259,
+      "name": "Diop",
+      "position": "DEF",
+      "price": 3.8,
+      "baseline": 11.662938304796075,
+      "candidate": 11.51643169683588
+    },
+    {
+      "id": 304,
+      "name": "O'Shea",
+      "position": "DEF",
+      "price": 3.9,
+      "baseline": 13.861883326784529,
+      "candidate": 13.72223396377037
+    },
+    {
+      "id": 305,
+      "name": "Davis",
+      "position": "DEF",
+      "price": 4.0,
+      "baseline": 12.843914988022266,
+      "candidate": 8.231102901004553
+    },
+    {
+      "id": 592,
+      "name": "Ouattara",
+      "position": "DEF",
+      "price": 4.0,
+      "baseline": 10.761436872275493,
+      "candidate": 11.090304262940688
+    },
+    {
+      "id": 330,
+      "name": "Bogle",
+      "position": "DEF",
+      "price": 4.9,
+      "baseline": 15.109639925818307,
+      "candidate": 16.483281790460367
+    },
+    {
+      "id": 331,
+      "name": "Gudmundsson",
+      "position": "DEF",
+      "price": 4.5,
+      "baseline": 10.727437771301577,
+      "candidate": 11.848620737506678
+    },
+    {
+      "id": 332,
+      "name": "Justin",
+      "position": "DEF",
+      "price": 4.6,
+      "baseline": 14.53818330565256,
+      "candidate": 15.113467873807796
+    },
+    {
+      "id": 334,
+      "name": "Muharemovi\u0107",
+      "position": "DEF",
+      "price": 5.3,
+      "baseline": 18.897651030077025,
+      "candidate": 19.03440175746681
+    },
+    {
+      "id": 598,
+      "name": "Elvedi",
+      "position": "DEF",
+      "price": 4.5,
+      "baseline": 14.942073491423628,
+      "candidate": 15.25072131464491
+    },
+    {
+      "id": 356,
+      "name": "Virgil",
+      "position": "DEF",
+      "price": 6.5,
+      "baseline": 19.640663282671685,
+      "candidate": 17.658346125514324
+    },
+    {
+      "id": 358,
+      "name": "Kerkez",
+      "position": "DEF",
+      "price": 5.2,
+      "baseline": 12.4458912924927,
+      "candidate": 12.71916456983527
+    },
+    {
+      "id": 362,
+      "name": "Jacquet",
+      "position": "DEF",
+      "price": 5.2,
+      "baseline": 17.385485906335404,
+      "candidate": 18.514201765368664
+    },
+    {
+      "id": 579,
+      "name": "Araujo",
+      "position": "DEF",
+      "price": 5.5,
+      "baseline": 17.328108348192956,
+      "candidate": 18.02548494329658
+    },
+    {
+      "id": 388,
+      "name": "Gu\u00e9hi",
+      "position": "DEF",
+      "price": 5.9,
+      "baseline": 15.844399383824001,
+      "candidate": 16.78177414597856
+    },
+    {
+      "id": 389,
+      "name": "Matheus N.",
+      "position": "DEF",
+      "price": 5.9,
+      "baseline": 13.997447025409443,
+      "candidate": 14.894974706956535
+    },
+    {
+      "id": 390,
+      "name": "R\u00faben",
+      "position": "DEF",
+      "price": 5.5,
+      "baseline": 13.18735473317317,
+      "candidate": 13.837872550470504
+    },
+    {
+      "id": 391,
+      "name": "Gvardiol",
+      "position": "DEF",
+      "price": 5.5,
+      "baseline": 15.570702185357737,
+      "candidate": 16.229553540659623
+    },
+    {
+      "id": 393,
+      "name": "Khusanov",
+      "position": "DEF",
+      "price": 5.3,
+      "baseline": 12.607269258623397,
+      "candidate": 13.375608159628008
+    },
+    {
+      "id": 416,
+      "name": "De Ligt",
+      "position": "DEF",
+      "price": 4.9,
+      "baseline": 9.676649503868395,
+      "candidate": 10.327508148819344
+    },
+    {
+      "id": 417,
+      "name": "Dalot",
+      "position": "DEF",
+      "price": 4.7,
+      "baseline": 10.117971016037313,
+      "candidate": 10.042541192731159
+    },
+    {
+      "id": 418,
+      "name": "Maguire",
+      "position": "DEF",
+      "price": 4.5,
+      "baseline": 11.737550200140454,
+      "candidate": 12.889276837354167
+    },
+    {
+      "id": 420,
+      "name": "Yoro",
+      "position": "DEF",
+      "price": 4.8,
+      "baseline": 8.1678685824362,
+      "candidate": 2.8536561719566107
+    },
+    {
+      "id": 445,
+      "name": "Thiaw",
+      "position": "DEF",
+      "price": 4.9,
+      "baseline": 14.152054685340055,
+      "candidate": 14.409713791844931
+    },
+    {
+      "id": 448,
+      "name": "Burn",
+      "position": "DEF",
+      "price": 4.8,
+      "baseline": 14.187562860512523,
+      "candidate": 14.762912029512783
+    },
+    {
+      "id": 449,
+      "name": "Hall",
+      "position": "DEF",
+      "price": 5.1,
+      "baseline": 19.30764609177827,
+      "candidate": 15.32028630421684
+    },
+    {
+      "id": 593,
+      "name": "Dedi\u0107",
+      "position": "DEF",
+      "price": 4.3,
+      "baseline": 10.797992459524966,
+      "candidate": 5.47878281588331
+    },
+    {
+      "id": 201,
+      "name": "Mu\u00f1oz",
+      "position": "DEF",
+      "price": 5.2,
+      "baseline": 15.694128581279388,
+      "candidate": 15.465113698244652
+    },
+    {
+      "id": 469,
+      "name": "N.Williams",
+      "position": "DEF",
+      "price": 4.8,
+      "baseline": 16.173282761471413,
+      "candidate": 16.95648143959606
+    },
+    {
+      "id": 471,
+      "name": "Milenkovi\u0107",
+      "position": "DEF",
+      "price": 5.4,
+      "baseline": 11.085605474100866,
+      "candidate": 12.438952359690553
+    },
+    {
+      "id": 472,
+      "name": "Murillo",
+      "position": "DEF",
+      "price": 5.5,
+      "baseline": 19.558110260750624,
+      "candidate": 20.082861232355096
+    },
+    {
+      "id": 474,
+      "name": "Jair Cunha",
+      "position": "DEF",
+      "price": 4.4,
+      "baseline": 13.71438412138683,
+      "candidate": 14.541602878356642
+    },
+    {
+      "id": 112,
+      "name": "Van Hecke",
+      "position": "DEF",
+      "price": 5.3,
+      "baseline": 16.340881274458756,
+      "candidate": 17.662840721418345
+    },
+    {
+      "id": 499,
+      "name": "Pedro Porro",
+      "position": "DEF",
+      "price": 5.3,
+      "baseline": 7.3820635177621305,
+      "candidate": 3.7578663160123806
+    },
+    {
+      "id": 502,
+      "name": "Robertson",
+      "position": "DEF",
+      "price": 4.3,
+      "baseline": 11.934965747604307,
+      "candidate": 12.305493283221569
+    },
+    {
+      "id": 503,
+      "name": "Van de Ven",
+      "position": "DEF",
+      "price": 5.0,
+      "baseline": 11.844063399281174,
+      "candidate": 12.512113601698218
+    },
+    {
+      "id": 533,
+      "name": "Mukiele",
+      "position": "DEF",
+      "price": 5.3,
+      "baseline": 16.654654842180104,
+      "candidate": 17.802694913983515
+    },
+    {
+      "id": 534,
+      "name": "Hume",
+      "position": "DEF",
+      "price": 4.1,
+      "baseline": 15.073098517869715,
+      "candidate": 15.328416767335703
+    },
+    {
+      "id": 536,
+      "name": "Reinildo",
+      "position": "DEF",
+      "price": 4.4,
+      "baseline": 13.72158360832531,
+      "candidate": 11.726038094840034
+    },
+    {
+      "id": 539,
+      "name": "O'Nien",
+      "position": "DEF",
+      "price": 3.9,
+      "baseline": 12.357907958398783,
+      "candidate": 12.181139974081926
+    }
+  ],
+  "fixtures": [
+    {
+      "id": 145,
+      "event": 15,
+      "team_h": 10,
+      "team_a": 4,
+      "kickoff_time": "2026-12-12T15:00:00Z"
+    },
+    {
+      "id": 147,
+      "event": 15,
+      "team_h": 12,
+      "team_a": 17,
+      "kickoff_time": "2026-12-12T15:00:00Z"
+    },
+    {
+      "id": 148,
+      "event": 15,
+      "team_h": 14,
+      "team_a": 13,
+      "kickoff_time": "2026-12-12T15:00:00Z"
+    },
+    {
+      "id": 149,
+      "event": 15,
+      "team_h": 15,
+      "team_a": 6,
+      "kickoff_time": "2026-12-12T17:30:00Z"
+    },
+    {
+      "id": 141,
+      "event": 15,
+      "team_h": 1,
+      "team_a": 3,
+      "kickoff_time": "2026-12-13T14:00:00Z"
+    },
+    {
+      "id": 142,
+      "event": 15,
+      "team_h": 5,
+      "team_a": 9,
+      "kickoff_time": "2026-12-13T14:00:00Z"
+    },
+    {
+      "id": 150,
+      "event": 15,
+      "team_h": 20,
+      "team_a": 18,
+      "kickoff_time": "2026-12-13T14:00:00Z"
+    },
+    {
+      "id": 143,
+      "event": 15,
+      "team_h": 7,
+      "team_a": 2,
+      "kickoff_time": "2026-12-13T16:30:00Z"
+    },
+    {
+      "id": 144,
+      "event": 15,
+      "team_h": 8,
+      "team_a": 16,
+      "kickoff_time": "2026-12-13T19:00:00Z"
+    },
+    {
+      "id": 146,
+      "event": 15,
+      "team_h": 11,
+      "team_a": 19,
+      "kickoff_time": "2026-12-14T20:00:00Z"
+    },
+    {
+      "id": 153,
+      "event": 16,
+      "team_h": 4,
+      "team_a": 17,
+      "kickoff_time": "2026-12-19T12:30:00Z"
+    },
+    {
+      "id": 152,
+      "event": 16,
+      "team_h": 3,
+      "team_a": 7,
+      "kickoff_time": "2026-12-19T15:00:00Z"
+    },
+    {
+      "id": 156,
+      "event": 16,
+      "team_h": 13,
+      "team_a": 10,
+      "kickoff_time": "2026-12-19T15:00:00Z"
+    },
+    {
+      "id": 158,
+      "event": 16,
+      "team_h": 15,
+      "team_a": 11,
+      "kickoff_time": "2026-12-19T15:00:00Z"
+    },
+    {
+      "id": 157,
+      "event": 16,
+      "team_h": 14,
+      "team_a": 19,
+      "kickoff_time": "2026-12-19T17:30:00Z"
+    },
+    {
+      "id": 154,
+      "event": 16,
+      "team_h": 5,
+      "team_a": 12,
+      "kickoff_time": "2026-12-20T14:00:00Z"
+    },
+    {
+      "id": 159,
+      "event": 16,
+      "team_h": 18,
+      "team_a": 9,
+      "kickoff_time": "2026-12-20T14:00:00Z"
+    },
+    {
+      "id": 160,
+      "event": 16,
+      "team_h": 20,
+      "team_a": 8,
+      "kickoff_time": "2026-12-20T14:00:00Z"
+    },
+    {
+      "id": 151,
+      "event": 16,
+      "team_h": 1,
+      "team_a": 16,
+      "kickoff_time": "2026-12-20T16:30:00Z"
+    },
+    {
+      "id": 155,
+      "event": 16,
+      "team_h": 6,
+      "team_a": 2,
+      "kickoff_time": "2026-12-21T20:00:00Z"
+    },
+    {
+      "id": 161,
+      "event": 17,
+      "team_h": 2,
+      "team_a": 13,
+      "kickoff_time": "2026-12-26T12:30:00Z"
+    },
+    {
+      "id": 164,
+      "event": 17,
+      "team_h": 9,
+      "team_a": 20,
+      "kickoff_time": "2026-12-26T15:00:00Z"
+    },
+    {
+      "id": 165,
+      "event": 17,
+      "team_h": 10,
+      "team_a": 5,
+      "kickoff_time": "2026-12-26T15:00:00Z"
+    },
+    {
+      "id": 167,
+      "event": 17,
+      "team_h": 12,
+      "team_a": 4,
+      "kickoff_time": "2026-12-26T15:00:00Z"
+    },
+    {
+      "id": 170,
+      "event": 17,
+      "team_h": 19,
+      "team_a": 3,
+      "kickoff_time": "2026-12-26T15:00:00Z"
+    },
+    {
+      "id": 166,
+      "event": 17,
+      "team_h": 11,
+      "team_a": 14,
+      "kickoff_time": "2026-12-26T17:30:00Z"
+    },
+    {
+      "id": 169,
+      "event": 17,
+      "team_h": 17,
+      "team_a": 15,
+      "kickoff_time": "2026-12-26T20:00:00Z"
+    },
+    {
+      "id": 162,
+      "event": 17,
+      "team_h": 7,
+      "team_a": 6,
+      "kickoff_time": "2026-12-27T14:00:00Z"
+    },
+    {
+      "id": 168,
+      "event": 17,
+      "team_h": 16,
+      "team_a": 18,
+      "kickoff_time": "2026-12-27T16:30:00Z"
+    },
+    {
+      "id": 163,
+      "event": 17,
+      "team_h": 8,
+      "team_a": 1,
+      "kickoff_time": "2026-12-27T19:00:00Z"
+    },
+    {
+      "id": 176,
+      "event": 18,
+      "team_h": 11,
+      "team_a": 13,
+      "kickoff_time": "2026-12-29T19:30:00Z"
+    },
+    {
+      "id": 180,
+      "event": 18,
+      "team_h": 19,
+      "team_a": 5,
+      "kickoff_time": "2026-12-29T19:30:00Z"
+    },
+    {
+      "id": 174,
+      "event": 18,
+      "team_h": 9,
+      "team_a": 15,
+      "kickoff_time": "2026-12-29T20:15:00Z"
+    },
+    {
+      "id": 172,
+      "event": 18,
+      "team_h": 7,
+      "team_a": 4,
+      "kickoff_time": "2026-12-30T19:30:00Z"
+    },
+    {
+      "id": 173,
+      "event": 18,
+      "team_h": 8,
+      "team_a": 3,
+      "kickoff_time": "2026-12-30T19:30:00Z"
+    },
+    {
+      "id": 175,
+      "event": 18,
+      "team_h": 10,
+      "team_a": 1,
+      "kickoff_time": "2026-12-30T19:30:00Z"
+    },
+    {
+      "id": 178,
+      "event": 18,
+      "team_h": 16,
+      "team_a": 20,
+      "kickoff_time": "2026-12-30T19:30:00Z"
+    },
+    {
+      "id": 179,
+      "event": 18,
+      "team_h": 17,
+      "team_a": 18,
+      "kickoff_time": "2026-12-30T19:30:00Z"
+    },
+    {
+      "id": 171,
+      "event": 18,
+      "team_h": 2,
+      "team_a": 14,
+      "kickoff_time": "2026-12-30T20:15:00Z"
+    },
+    {
+      "id": 177,
+      "event": 18,
+      "team_h": 12,
+      "team_a": 6,
+      "kickoff_time": "2026-12-30T20:15:00Z"
+    },
+    {
+      "id": 186,
+      "event": 19,
+      "team_h": 13,
+      "team_a": 9,
+      "kickoff_time": "2027-01-01T20:00:00Z"
+    },
+    {
+      "id": 184,
+      "event": 19,
+      "team_h": 5,
+      "team_a": 16,
+      "kickoff_time": "2027-01-02T12:30:00Z"
+    },
+    {
+      "id": 181,
+      "event": 19,
+      "team_h": 1,
+      "team_a": 12,
+      "kickoff_time": "2027-01-02T15:00:00Z"
+    },
+    {
+      "id": 183,
+      "event": 19,
+      "team_h": 4,
+      "team_a": 8,
+      "kickoff_time": "2027-01-02T15:00:00Z"
+    },
+    {
+      "id": 187,
+      "event": 19,
+      "team_h": 14,
+      "team_a": 7,
+      "kickoff_time": "2027-01-02T15:00:00Z"
+    },
+    {
+      "id": 189,
+      "event": 19,
+      "team_h": 18,
+      "team_a": 10,
+      "kickoff_time": "2027-01-02T15:00:00Z"
+    },
+    {
+      "id": 190,
+      "event": 19,
+      "team_h": 20,
+      "team_a": 11,
+      "kickoff_time": "2027-01-02T15:00:00Z"
+    },
+    {
+      "id": 182,
+      "event": 19,
+      "team_h": 3,
+      "team_a": 2,
+      "kickoff_time": "2027-01-02T17:30:00Z"
+    },
+    {
+      "id": 185,
+      "event": 19,
+      "team_h": 6,
+      "team_a": 17,
+      "kickoff_time": "2027-01-03T14:00:00Z"
+    },
+    {
+      "id": 188,
+      "event": 19,
+      "team_h": 15,
+      "team_a": 19,
+      "kickoff_time": "2027-01-03T16:30:00Z"
+    }
+  ]
+}

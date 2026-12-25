@@ -1,10 +1,10 @@
 {
   "season": "2026-27",
   "pending_origins": [
-    12,
     14,
     15,
-    16
+    16,
+    17
   ],
   "completed_windows": [
     {
@@ -180,31 +180,89 @@
           ]
         }
       }
+    },
+    {
+      "origin": 12,
+      "position": "DEF",
+      "players": 80,
+      "scores": {
+        "baseline": {
+          "mae": 6.215310861474708,
+          "top5_points_per_pick": 18.2,
+          "picks": [
+            4,
+            115,
+            356,
+            504,
+            112
+          ]
+        },
+        "candidate": {
+          "mae": 6.432178451092523,
+          "top5_points_per_pick": 18.2,
+          "picks": [
+            4,
+            115,
+            356,
+            504,
+            112
+          ]
+        }
+      }
+    },
+    {
+      "origin": 12,
+      "position": "MID",
+      "players": 81,
+      "scores": {
+        "baseline": {
+          "mae": 6.934633820261902,
+          "top5_points_per_pick": 22.0,
+          "picks": [
+            627,
+            13,
+            480,
+            426,
+            400
+          ]
+        },
+        "candidate": {
+          "mae": 7.112618783426415,
+          "top5_points_per_pick": 17.6,
+          "picks": [
+            154,
+            124,
+            627,
+            40,
+            13
+          ]
+        }
+      }
     }
   ],
   "summary": {
     "DEF": {
-      "origins": 3,
-      "player_origins": 232,
+      "origins": 4,
+      "player_origins": 312,
       "baseline": {
-        "mae": 6.444424873634084,
-        "top5_points_per_pick": 19.53333333333333
+        "mae": 6.385677691029116,
+        "top5_points_per_pick": 19.2
       },
       "candidate": {
-        "mae": 6.557027751276356,
-        "top5_points_per_pick": 17.53333333333333
+        "mae": 6.5250151102035785,
+        "top5_points_per_pick": 17.7
       }
     },
     "MID": {
-      "origins": 3,
-      "player_origins": 245,
+      "origins": 4,
+      "player_origins": 326,
       "baseline": {
-        "mae": 6.191294676943183,
-        "top5_points_per_pick": 19.400000000000002
+        "mae": 6.37598937206225,
+        "top5_points_per_pick": 20.05
       },
       "candidate": {
-        "mae": 6.319051559707964,
-        "top5_points_per_pick": 20.0
+        "mae": 6.516226237993838,
+        "top5_points_per_pick": 19.4
       }
     }
   },
